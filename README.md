@@ -2,9 +2,9 @@ GroundStudio BME280 module
 ====================================
 ![BMx280 module REV1 0 0](https://github.com/GroundStudio/BME280_module/assets/77836107/7f3e8770-f32f-47ed-beae-876826c8bed9)
 
-Get it from [ardushop.ro](https://ardushop.ro/ro/118-groundstudio)
+Get it from [ardushop.ro](https://ardushop.ro/en/modules/397-bme280-module-groundstudio-6427854000484.html)
 
-Explore all the GroundStudio products at [GroundStudio.ro](https://groundstudio.ro/)
+Explore all the GroundStudio products at [ardushop.ro](https://ardushop.ro/en/37-groundstudio)
 
 Description
 -------------------
